@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.whatsable/whatsapp-mcp",
-  "title": "Whatsable WhatsApp MCP",
-  "description": "Hosted WhatsApp MCP server on the official WhatsApp Business API. Free to start.",
+  "name": "app.whatsable/mcp",
+  "title": "WhatsAble for WhatsApp Business",
+  "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts and AI agents.",
   "version": "1.0.0",
-  "websiteUrl": "https://whatsable.app/whatsapp-mcp?utm_source=mcp_registry",
+  "websiteUrl": "https://docs.whatsable.app/mcp",
   "repository": {
-    "url": "https://github.com/Whatsable/whatsapp-mcp",
+    "url": "https://github.com/Chat-Mago/whatsapp-mcp",
     "source": "github"
   },
   "remotes": [
