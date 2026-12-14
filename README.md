@@ -1,10 +1,12 @@
-# Whatsable WhatsApp MCP server
+# WhatsApp & Instagram by Whatsable
 
-Whatsable is a hosted WhatsApp MCP server on the official WhatsApp Business API. It connects Claude, ChatGPT, Cursor, Claude Code, Codex, VS Code and other MCP clients to your own WhatsApp Business numbers. It is free to start.
+Reply to WhatsApp and Instagram DMs, send WhatsApp templates and broadcasts, manage AI agents.
+
+WhatsApp & Instagram by Whatsable is a hosted MCP server on the official WhatsApp Business API. It connects Claude, ChatGPT, Cursor, Claude Code, Codex, VS Code and other MCP clients to your own WhatsApp Business numbers, and to the Instagram accounts you connect in Whatsable. It is free to start.
 
 - **Server URL:** `https://api.whatsable.app/mcp`
 - **Transport:** streamable HTTP
-- **Auth:** OAuth (the AI app registers itself, then you sign in and approve), or a Whatsable API key as a Bearer header
+- **Auth:** OAuth 2.1 (the AI app registers itself, then you sign in and approve), or a Whatsable API key as a Bearer header
 - **Website:** [whatsable.app/whatsapp-mcp](https://whatsable.app/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=mcp_listing)
 - **Docs:** [docs.whatsable.app/mcp](https://docs.whatsable.app/mcp)
 
@@ -19,19 +21,31 @@ Ask your AI app things like:
 - "Send the order_shipped template to these 20 customers."
 - "Give me my daily WhatsApp report: chats, failures, handoffs, and what is scheduled."
 
-It reads conversations, sends messages and Meta-approved templates, schedules follow-ups, and manages contacts and labels. On paid plans it also runs broadcasts, manages AI agents and reports on team response times. One connection can use one, several or all of your WhatsApp numbers.
+It reads conversations, sends messages and Meta-approved templates, schedules follow-ups, and manages contacts and labels. It also runs WhatsApp broadcasts, manages AI agents and reads messaging analytics. What your plan includes is on the plans page below. One connection can use one, several or all of your WhatsApp numbers.
 
-When you connect, you choose the access: **Full access**, **Send and read**, or **Read only**. The AI app sees only the tools that access allows. Read only cannot send or change anything.
+When you connect, you choose the access: **Full access**, **Send and read**, or **Read only**. Every tool is listed. A tool your access does not allow is refused, and the refusal names the permission it needs. Read only cannot send or change anything.
+
+## Instagram
+
+The same connection reaches the Instagram accounts and Facebook Pages you connected in Whatsable. Their chats share the inbox with WhatsApp, and your AI app reads them when it asks for Instagram, Messenger or all chats.
+
+- It reads Instagram direct messages and replies with text or a file.
+- The person must have written first. A reply goes within 24 hours of their last message, or 7 days when they came from an ad. After that, nothing reaches them until they write again.
+- Instagram has no templates, scheduled messages or broadcasts. Those stay on WhatsApp.
+- A file goes without a caption, and Instagram has no reply buttons.
+- Only an AI app connection approved for **All numbers** reaches Instagram. A connection limited to some numbers sees WhatsApp only.
+
+Example: "Who is waiting for an answer on Instagram? Reply to Lena that we ship to Canada."
 
 ## Plans
 
 | Plan | Price | MCP server | Limits |
 |---|---|---|---|
-| Free | $0 | Yes | 1 WhatsApp number, unlimited messages with up to 100 people a month, templates, scheduled messages, last 30 days of history |
-| Work | $19/month | Yes | 500 people a month, team inbox, broadcasts |
-| Growth | $39/month | Yes | 1,500 people a month, AI agent |
+| Free | $0 | Yes | 1 channel (a WhatsApp number, an Instagram account or a Messenger Page), 50 people a month, 30 days of history, templates, scheduled messages, AI agent, limited inbox |
+| Work | $19/month | Yes | 500 people a month, 1 WhatsApp number, 1 seat, team inbox, broadcasts, AI agent |
+| Growth | $39/month | Yes | 1,500 people a month, 2 WhatsApp numbers, 3 seats, team inbox, broadcasts, AI agent |
 
-Every new account starts with 14 days of Pro, no card needed, counted from the first connected number. Pro and Agency also include the MCP server and add API keys. Bulk Message does not include the MCP server. Meta bills its template fees separately, with no Whatsable markup. Full limits: [docs.whatsable.app/mcp/plans](https://docs.whatsable.app/mcp/plans).
+Every new account starts with a free trial of every Pro feature, no card needed, counted from the first connected channel. Pro and Agency also include the MCP server and add API keys. Bulk Message includes neither the MCP server nor API keys. Meta bills its conversation fees at Meta's rates, and Whatsable adds 0% markup. Trial length and every limit: [docs.whatsable.app/mcp/plans](https://docs.whatsable.app/mcp/plans).
 
 [Sign up for free](https://console.whatsable.app/sign-up?product=connector&utm_source=github&utm_medium=readme&utm_campaign=mcp_listing). An owner or admin of the Whatsable organization connects the AI app.
 
@@ -122,7 +136,7 @@ Setup guides for Gemini, Grok, Perplexity, Copilot Studio, Windsurf, Zed, Cline,
 
 ## Tools
 
-The server lists its own tools, and the list depends on the access you approve and your plan.
+The main tools, by group. The server lists its own full set, which also covers website chat, AI agent apps, contact memory and wake-ups, and conversation ratings.
 
 | Group | Tools |
 |---|---|
